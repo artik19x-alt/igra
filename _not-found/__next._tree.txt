@@ -1,4 +1,4 @@
-:HL["/igra/_next/static/chunks/35-w_2m-ih20p.css","style"]
+:HL["/igra/_next/static/chunks/40p7i2t3tjy0h.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"icKch6vEqOom4g8tD2Nl_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"lgZuNUwFSZoalnKqbro8F","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
